@@ -10,3 +10,12 @@
 - how to navigate linux terminal and vps 
 - Technical documentation 
 - Api's and webhooks.
+
+
+## NOTES ##
+
+- for perfect prompting in claude, it needs iterations e.g once you ask it to do someting you make sure it list the pland for you for preview.
+
+- `sudo Docker ps` allows you to know some information about an active container ( in my case i wanted to know the port n8n was running in)
+
+- xdg-open http://localhost:port (opening a port from terminal )
