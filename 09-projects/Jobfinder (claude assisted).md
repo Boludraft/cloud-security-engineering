@@ -19,3 +19,5 @@
 - `sudo Docker ps` allows you to know some information about an active container ( in my case i wanted to know the port n8n was running in)
 
 - xdg-open http://localhost:port (opening a port from terminal )
+
+- Learnt how to use google api console to setup an api, how to configure my Oauth consent screen and also creatle my google Oauth client credentials which was used for n8n setup initially but can be used for other application purposes.
