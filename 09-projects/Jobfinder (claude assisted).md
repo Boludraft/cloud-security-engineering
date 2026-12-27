@@ -21,3 +21,5 @@
 - xdg-open http://localhost:port (opening a port from terminal )
 
 - Learnt how to use google api console to setup an api, how to configure my Oauth consent screen and also creatle my google Oauth client credentials which was used for n8n setup initially but can be used for other application purposes.
+
+- Learnt how to configure google apis more and how to use error messages as a tool for debugging faster. The job finder automation works to some extent now.
