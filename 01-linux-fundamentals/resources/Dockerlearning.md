@@ -9,7 +9,9 @@
  - I can start docker using `sudo systemctl start docker`.
 
 
- first error gotten when staring docker  [01-linux-fundamentals](images/dockererr)
+ first error gotten when staring docker
+
+![Docker error when starting Docker](../images/dockererr.png)
 
 what caused the error?
 
