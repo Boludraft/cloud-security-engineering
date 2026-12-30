@@ -25,3 +25,5 @@
 - Learnt how to configure google apis more and how to use error messages as a tool for debugging faster. The job finder automation works to some extent now.
 
 - completed building the automation and successfully linked all api's together.
+
+project image - 
